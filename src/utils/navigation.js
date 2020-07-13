@@ -1,0 +1,7 @@
+export const HOME = 'FlashCards'
+export const DECK_LIST = 'Decks'
+export const DECK = 'Deck'
+export const ADD_DECK = 'Add Deck'
+export const ADD_CARD = 'Add Card'
+export const QUIZ = 'Quiz'
+export const QUIZ_COMPLETE = 'Quiz Complete'
